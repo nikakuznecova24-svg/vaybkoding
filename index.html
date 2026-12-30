@@ -2,8 +2,9 @@
 <html lang="ru" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ника Кузнецова | ИИ-решения и вайбкодинг для бизнеса</title>
+    <link rel="canonical" href="https://nikakuznecovaa.ru/">
     <meta name="description" content="Создаю сайты, лендинги, ИИ-агентов, воронки и мини-приложения на вайбкодинге. Готовый продукт за 5–10 дней.">
     <meta property="og:title" content="ИИ-решения и вайбкодинг для бизнеса. Готовый продукт за несколько дней">
     <meta property="og:description" content="Сайты, лендинги, ИИ-агенты, воронки в Telegram, мини-приложения и чат-боты. От идеи до готового продукта 5–10 дней.">
@@ -387,6 +388,21 @@
                 animation-duration: 8s;
             }
         }
+        /* Keep the ticker fully visible under the sticky header while scrolling. */
+        .marquee-stick-scope {
+            min-height: 15rem;
+            margin-bottom: -10.375rem;
+        }
+        .marquee-stick {
+            position: sticky;
+            top: 5rem;
+            z-index: 25;
+        }
+        @media (min-width: 640px) {
+            .marquee-stick {
+                top: 5.25rem;
+            }
+        }
         /* Spotlight Card Interactive effect variables */
         .spotlight-card {
             position: relative;
@@ -672,8 +688,11 @@
             </div>
 
         </div>
+    </section>
 
         <!-- Elegant Infinite Marquee Ticker -->
+        <div class="marquee-stick-scope">
+        <div class="marquee-stick">
         <div class="w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] overflow-hidden py-5 bg-gradient-to-r from-accent-terracotta to-accent-sunset select-none cursor-pointer group hover:from-accent-sunset hover:to-accent-terracotta transition-all duration-500 shadow-lg border-y border-white/10" onclick="document.getElementById('audit').scrollIntoView({ behavior: 'smooth' })">
             <div class="animate-marquee flex gap-12 items-center">
                 <!-- Set 1 -->
@@ -708,7 +727,8 @@
                 </div>
             </div>
         </div>
-    </section>
+        </div>
+        </div>
 
     <!-- Section: Services with tighter spacing -->
     <section id="services" class="py-16 relative z-10 px-4">
